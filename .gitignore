@@ -1,0 +1,13 @@
+# Capital IQ transcripts are LICENSED -- never commit the documents to Git.
+Earning_Call_Transcripts/
+data/
+
+# Local config / secrets
+config.local.yaml
+.env
+
+*.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

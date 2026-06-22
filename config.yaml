@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------------
+# Config for the earnings call transcript ingestion pipeline.
+# Processes PDFs you downloaded manually from Capital IQ Pro.
+# ---------------------------------------------------------------------------
+
+collection:
+  # Map each raw sub-folder name to its ticker.
+  # Folders not listed here fall back to the folder name minus '_Transcripts',
+  # upper-cased (e.g. 'Amd_Transcripts' -> AMD). Apple needs an explicit entry
+  # because the folder says "Apple" but the ticker is AAPL.
+  folder_to_ticker:
+    Apple_Transcripts: AAPL
+    Amd_Transcripts: AMD
+    # Add more as you download them, e.g.:
+    # Nvidia_Transcripts: NVDA
+    # Jpmorgan_Transcripts: JPM
+
+storage:
+  # Folder that contains the <Company>_Transcripts sub-folders (your downloads).
+  raw_dir: "/Users/baristekdemir/Desktop/Earning_Call_Transcripts"
+  # intermediate/ and final/ are created/used here.
+  out_dir: "./data/transcripts"
